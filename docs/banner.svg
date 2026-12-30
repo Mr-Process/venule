@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="venule — Clone edges drawn as an SVG grid.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#180812"/>
+      <stop offset="1" stop-color="#2b1022"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="220" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <g fill="none" stroke="#f472b6" opacity=".3" stroke-width="3"><path d="M760 20 C860 20, 980 0, 1200 10"/><path d="M760 44 C860 44, 980 24, 1200 34"/><path d="M760 68 C860 68, 980 48, 1200 58"/><path d="M760 92 C860 92, 980 72, 1200 82"/><path d="M760 116 C860 116, 980 96, 1200 106"/><path d="M760 140 C860 140, 980 120, 1200 130"/><path d="M760 164 C860 164, 980 144, 1200 154"/><path d="M760 188 C860 188, 980 168, 1200 178"/><path d="M760 212 C860 212, 980 192, 1200 202"/></g>
+    <g transform="translate(48,54) scale(1.0)">
+      <rect width="112" height="112" rx="26" fill="#180812"/>
+      <rect x="2" y="2" width="108" height="108" rx="24" fill="none" stroke="#f472b6" stroke-width="2" opacity=".35"/>
+      <path d="M56 88 V58 M56 58 L34 30 M56 58 L78 30" fill="none" stroke="#f472b6" stroke-width="7" stroke-linecap="round"/><circle cx="34" cy="30" r="5" fill="#f472b6"/><circle cx="78" cy="30" r="5" fill="#f472b6"/>
+    </g>
+    <text x="196" y="112" fill="#ffffff" font-size="66" font-weight="700" font-family="Menlo, Monaco, Consolas, monospace">venule</text>
+    <text x="200" y="158" fill="#fbcfe8" font-size="22" font-family="-apple-system, Helvetica, Arial, sans-serif">Clone edges drawn as an SVG grid.</text>
+    <text x="200" y="190" fill="#f472b6" font-size="13" font-family="Menlo, Monaco, Consolas, monospace" letter-spacing="2">BLOOD 0.0.26 · MIT · v0.1.0</text>
+  </g>
+</svg>

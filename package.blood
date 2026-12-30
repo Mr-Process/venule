@@ -1,0 +1,8 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+Package {
+    name: "blood_ownership_graph"
+    version: "0.1.0"
+    entry: "blood_ownership_graph.main"
+}
